@@ -2,6 +2,16 @@
 
 Hardware files for the 13.3-inch OpenPaper L e-Paper photo frame. This directory follows the [Paper 7 hardware](../paper7/) structure, with Fusion CAD, printable replacement parts, PCB sources and back-panel laser templates.
 
+## Technical drawings
+
+Each PDF contains two A4 sheets with dimensions in millimetres. Print at 100% to preserve the scale marked on each view.
+
+| Component | Both sheets | Sheet 1 (PNG) | Sheet 2 (PNG) |
+| --- | --- | --- | --- |
+| OpenPaper Kit L | [PDF](./drawings/openpaper-kit-13-en.pdf) | [Front and side](./drawings/openpaper-kit-13-en-front.png) | [Board and mounting holes](./drawings/openpaper-kit-13-en-back.png) |
+| 13.3″ Spectra 6 panel | [PDF](./drawings/13-3-inch-spectra-6-panel-en.pdf) | [Front and side](./drawings/13-3-inch-spectra-6-panel-en-front.png) | [Flex cable and contacts](./drawings/13-3-inch-spectra-6-panel-en-back.png) |
+| OpenPaper L replacement frame | [PDF](./drawings/wechselrahmen-openpaper-l-en.pdf) | [Front and side](./drawings/wechselrahmen-openpaper-l-en-front.png) | [Rebate and rail section](./drawings/wechselrahmen-openpaper-l-en-back.png) |
+
 ## Fusion CAD
 
 | Front                                                                                          | Back (battery cover hidden)                                                                             |

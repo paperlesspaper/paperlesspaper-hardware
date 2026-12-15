@@ -10,6 +10,18 @@ There is also a short [blog post](https://paperlesspaper.de/en/blog/open-hardwar
 
 [![pcb side by side](images/paper7/photo-frames.jpg)](https://paperlesspaper.de/en)
 
+### Technical drawings
+
+Each PDF contains two A4 sheets with dimensions in millimetres. Print at 100% to preserve the scale marked on each view.
+
+| Component | Both sheets | Sheet 1 (PNG) | Sheet 2 (PNG) |
+| --- | --- | --- | --- |
+| OpenPaper Kit 7 | [PDF](./paper7/drawings/openpaper-kit-7-en.pdf) | [Front and side](./paper7/drawings/openpaper-kit-7-en-front.png) | [Board and mounting holes](./paper7/drawings/openpaper-kit-7-en-back.png) |
+| 7.3″ Spectra 6 panel | [PDF](./paper7/drawings/7-3-inch-spectra-6-panel-en.pdf) | [Front and side](./paper7/drawings/7-3-inch-spectra-6-panel-en-front.png) | [Flex cable and contacts](./paper7/drawings/7-3-inch-spectra-6-panel-en-back.png) |
+| OpenPaper Kit L | [PDF](./paperl/drawings/openpaper-kit-13-en.pdf) | [Front and side](./paperl/drawings/openpaper-kit-13-en-front.png) | [Board and mounting holes](./paperl/drawings/openpaper-kit-13-en-back.png) |
+| 13.3″ Spectra 6 panel | [PDF](./paperl/drawings/13-3-inch-spectra-6-panel-en.pdf) | [Front and side](./paperl/drawings/13-3-inch-spectra-6-panel-en-front.png) | [Flex cable and contacts](./paperl/drawings/13-3-inch-spectra-6-panel-en-back.png) |
+| OpenPaper L replacement frame | [PDF](./paperl/drawings/wechselrahmen-openpaper-l-en.pdf) | [Front and side](./paperl/drawings/wechselrahmen-openpaper-l-en-front.png) | [Rebate and rail section](./paperl/drawings/wechselrahmen-openpaper-l-en-back.png) |
+
 ### What you need
 
 Software:

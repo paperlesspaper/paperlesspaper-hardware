@@ -35,6 +35,24 @@ The archive was exported on **2026-09-14** after updating and saving the linked 
 
 [![OpenPaper L inner assembly](../images/paperl/inside.png)](../images/paperl/inside.png)
 
+One 13.3-inch frame takes **eight pieces**. The [Bambu Studio project](./print/OpenPaper-L.3mf) includes all eight on one plate. The [MakerWorld profile](https://makerworld.com/de/models/3836602-openpaper-l-epaper-frame-replacement-parts#profileId-4430947) is available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+For a replacement, choose an STL below. Each file contains one part in its print orientation. Import it in millimetres at 100% scale.
+
+| Part (STL) | Per frame | Size in print orientation (X × Y × Z, mm) | Supports |
+| --- | ---: | --- | --- |
+| [Battery compartment](./print/OpenPaper-L-Battery-compartment.stl) | 1 | 82.199 × 70.000 × 19.500 | Yes |
+| [Battery cover](./print/OpenPaper-L-Battery-cover.stl) | 1 | 65.284 × 64.699 × 3.200 | Yes |
+| [Battery-cover latch](./print/OpenPaper-L-Cover-latch.stl) | 1 | 15.500 × 9.500 × 19.800 | No |
+| [USB-C support](./print/OpenPaper-L-USB-C-support.stl) | 1 | 14.300 × 20.080 × 6.500 | No |
+| [Corner spacer](./print/OpenPaper-L-Corner-spacer.stl) | 4 | 6.605 × 6.605 × 10.000 | No |
+
+The profile uses black PETG HF, a 0.4 mm nozzle, 0.2 mm layers, two walls and 15% infill. Print the cover face down. Remove the supports from the compartment and cover, then [glue the latch into the cover](https://docs.paperlesspaper.de/manufacturing/3d-print#glue-the-battery-cover). Keep the flexible arm free. See [Display and PCB](https://docs.paperlesspaper.de/manufacturing/pcb-montage) for the four spacer positions and USB-C support.
+
+### Fusion assembly exports
+
+The [print files](./print/) come from the production print plates. For the battery compartment, use the 70 mm version above. The compartment in the September Fusion archive has a different mounting foot and measures 71.7 mm along Y.
+
 The [stl/](./stl/) files were exported from the above picture-frame assembly in **millimetres**, using binary STL and Fusion's high mesh refinement. Each file contains one part, without the hidden battery-compartment context body.
 
 | File                                                        | Fusion component | Bounding box in mm (X × Y × Z) |
@@ -45,7 +63,7 @@ The [stl/](./stl/) files were exported from the above picture-frame assembly in 
 | [Spring](./stl/paper-l-Spring.stl)                          | Spring           | 15.500 × 19.800 × 9.500        |
 | [USB holder](./stl/paper-l-USBHolder.stl)                   | USB holder       | 14.300 × 20.080 × 6.500        |
 
-Choose orientation, material and the required number of copies in your slicer for the assembly being built. The dimensions above describe the CAD coordinate orientation, not a recommended print orientation.
+These dimensions follow the Fusion assembly axes. Use the [print table above](#3d-print) for slicer dimensions and quantities.
 
 ## PCB
 
@@ -74,7 +92,8 @@ The laser files are the existing May 2026 production files. Check the battery an
 
 | Repository files                            | Original source                                                                                                     |
 | ------------------------------------------- | ------------------------------------------------------------------------------------------------------------------- |
-| Fusion archive and STL files                | Autodesk Fusion: `OpenPaper L Bilderrahmen`, exported 2026-09-14 after reference update                             |
+| [Print files](./print/) | OpenPaper L production plates for the P2S (battery compartment, cover and clip), P1S (spacer) and A1 mini (USB-C support) |
+| Fusion archive and [CAD STLs](./stl/) | Autodesk Fusion: `OpenPaper L Bilderrahmen`, exported 2026-09-14 after reference update                             |
 | PCB `.fsch` / `.fbrd`                       | Fusion's local native source snapshots, schematic v5 and board v13; the latter is referenced by the archived 3D PCB |
 | August Gerber, BOM and pick-and-place files | `Hardware/PCB/CAM133/V2/EPAPER133_V2_2026-08-17.zip`                                                                |
 | Zing AI                                     | `OpenPaper L/Aktuell Zing/OpenPaper L Rückseite-Zing2.ai` (2026-05-28)                                              |

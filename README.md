@@ -48,7 +48,9 @@ Hardware:
 | Paper 7 / OpenPaper 7 | [paper7/](./paper7/) — PCB, Fusion CAD, fixtures, laser-cut files and STL parts |
 | OpenPaper L (13.3-inch) | [paperl/](./paperl/) — Fusion assembly, PCB sources, manufacturing archive, laser-cut files and STL parts |
 
-See the [OpenPaper L hardware guide](./paperl/README.md) for file descriptions, source versions and manufacturing notes.
+### OpenPaper L (13.3-inch)
+
+Get the [Bambu Studio project](./paperl/print/OpenPaper-L.3mf) or open the [print profile on MakerWorld](https://makerworld.com/de/models/3836602-openpaper-l-epaper-frame-replacement-parts#profileId-4430947) to print all eight pieces for one frame. For a single replacement, see the [individual STLs and quantities](./paperl/README.md#3d-print). The [assembly guide](https://docs.paperlesspaper.de/manufacturing/pcb-montage) shows where each part goes.
 
 ### Paper 7 / OpenPaper 7
 
